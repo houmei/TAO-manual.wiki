@@ -10,8 +10,8 @@ number が 0 ならば 0 を返し、それ以外なら nil を返す。
 
 <例>
 
-    (zerop 1) -> nil
-    (zerop 0) -> 0
-    (zerop -2) -> nil
-    (zerop nil) エラー
-    (zerop "0") エラー
+        (zerop 1) -> nil
+        (zerop 0) -> 0
+        (zerop -2) -> nil
+        (zerop nil) エラー
+        (zerop "0") エラー
