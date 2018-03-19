@@ -2,4 +2,5 @@
 
 ## Alphabetical Index
 
+[y](index-y)
 [z](index-z)
