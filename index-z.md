@@ -1,1 +1,3 @@
-index-z
+# Z
+
+[zerop](zerop)
