@@ -1,4 +1,4 @@
 # X
 
 [xcons](xcons)  
-[xor#](xor#)
+[xor#](xor%23)
