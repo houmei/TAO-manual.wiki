@@ -1,4 +1,4 @@
 # X
 
-[xcons](xcons) 
+[xcons](xcons)  
 [xor#](xor#)
