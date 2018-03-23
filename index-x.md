@@ -1,4 +1,4 @@
 # X
 
-[xcons](xcons)  
-[xor#](xor%23)
+[xcons](xcons) 関数[#!subr]  
+[xor#](xor%23) ロカティブオペレータ
