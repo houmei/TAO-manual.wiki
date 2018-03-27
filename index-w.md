@@ -4,7 +4,7 @@
 
 [warn](warn) 関数[#!expr]
 
-[when]()
+[when](when) 関数[#!macro]
 
 [which-operations]()
 
