@@ -1,6 +1,6 @@
 # W
 
-wait-until-timeout
+[wait-until-timeout](wait-until-timeout) 関数[#!subr]
 
 warn
 
