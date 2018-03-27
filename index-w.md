@@ -2,49 +2,48 @@
 
 [wait-until-timeout](wait-until-timeout) 関数[#!subr]
 
-warn
+[warn]()
 
-when
+[when]()
 
-which-operations
+[which-operations]()
 
-which-operations
+[which-operations]()
 
-who-spy
+[who-spy]()
 
-with-input-from-string
+[with-input-from-string]()
 
-with-open-file
+[with-open-file]()
 
-with-open-stream
+[with-open-stream]()
 
-with-output-to-string
+[with-output-to-string]()
 
-within-class
+[within-class]()
 
-within-package
+[within-package]()
 
-without-interrupts
+[without-interrupts]()
 
-wrap
+[wrap]()
 
-write
+[write]()
 
-common:write
+[common:write]()
 
-write-byte
+[write-byte]()
 
-write-char
+[write-char]()
 
-write-line
+[write-line]()
 
-write-string
+[write-string]()
 
-write-string-justify
+[write-string-justify]()
 
-write-string-with-blank
+[write-string-with-blank]()
 
-write-to-string
+[write-to-string]()
 
-common:write-to-string
-
+[common:write-to-string]()
