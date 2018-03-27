@@ -4,7 +4,7 @@
 
 <説明>
 
-  形式 : y-or-n-p &opt string &rest arg1 arg2 ... argN
+  形式 : y-or-n-p _&opt string &rest arg1 arg2 ... argN_
 
 答えが yes (または Y) か no (または N) になるような質問をユーザーに尋ねる。yes なら t、no なら nil となる。string は質問を表すフォーマット文字列で、arg1 arg2 ... argN はその引数。
 
