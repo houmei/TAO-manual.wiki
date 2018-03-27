@@ -4,7 +4,7 @@
 
 <説明>
 
-  形式 : yes-or-no-p &opt string &rest arg1 arg2 ... argN
+  形式 : yes-or-no-p _&opt string &rest arg1 arg2 ... argN_
 
 答えが yes (または Y) か no (または N) になるような質問をユーザーに尋
 ね、yes ならば t、no ならば nil となる。yes, no 以外を入力すると、警告
