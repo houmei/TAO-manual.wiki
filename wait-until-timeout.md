@@ -3,10 +3,10 @@
 
 <説明>
 
-  形式 : wait-until-timeout tick
+  形式 : wait-until-timeout _tick_
 
 tick 刻み (1 刻み 20 ミリ秒) 過ぎるまで待つ。
 
 <例>
 
-`        (wait-until-timeout 100) -> nil`
+        (wait-until-timeout 100) -> nil
