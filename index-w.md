@@ -2,7 +2,7 @@
 
 [wait-until-timeout](wait-until-timeout) 関数[#!subr]
 
-[warn]()
+[warn](warn) 関数[#!expr]
 
 [when]()
 
