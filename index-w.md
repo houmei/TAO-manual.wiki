@@ -14,7 +14,7 @@
 
 [with-input-from-string](with-input-from-string) 関数[#!macro]
 
-[with-open-file]()
+[with-open-file](with-open-file) 関数[#!macro]
 
 [with-open-stream]()
 
