@@ -12,7 +12,7 @@
 
 [who-spy](who-spy) 関数[#!expr]
 
-[with-input-from-string]()
+[with-input-from-string](with-input-from-string) 関数[#!macro]
 
 [with-open-file]()
 
