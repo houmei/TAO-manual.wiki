@@ -6,7 +6,7 @@
 
 [when](when) 関数[#!macro]
 
-[which-operations](which-operations) メッセージ
+[which-operations](which-operations#which-operations-1) メッセージ
 
 [which-operations](which-operations) 関数[#!expr]
 
