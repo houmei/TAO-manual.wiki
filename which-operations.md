@@ -4,7 +4,7 @@
 
 <説明>
 
-  形式 : which-operations  object
+  形式 : which-operations  _object_
 
 object に送ることのできるメッセージのリストを返す。
 
