@@ -10,7 +10,7 @@
 
 [which-operations](which-operations) 関数[#!expr]
 
-[who-spy](who-spy)
+[who-spy](who-spy) 関数[#!expr]
 
 [with-input-from-string]()
 
