@@ -6,9 +6,9 @@
 
 [when](when) 関数[#!macro]
 
-[which-operations]() メッセージ
+[which-operations](which-operations) メッセージ
 
-[which-operations]() 関数[#!expr]
+[which-operations](which-operations) 関数[#!expr]
 
 [who-spy]()
 
