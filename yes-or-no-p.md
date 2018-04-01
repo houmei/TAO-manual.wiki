@@ -6,10 +6,9 @@
 
   形式 : yes-or-no-p _&opt string &rest arg1 arg2 ... argN_
 
-答えが yes (または Y) か no (または N) になるような質問をユーザーに尋
-ね、yes ならば t、no ならば nil となる。yes, no 以外を入力すると、警告
-を表示してベルを鳴らす。string は質問を表すフォーマット文字列で、arg1
-arg2 ... argN はその引数。
+答えが yes (または Y) か no (または N) になるような質問をユーザーに尋ね、yes ならば t、no ならば nil となる。
+yes, no 以外を入力すると、警告を表示してベルを鳴らす。
+string は質問を表すフォーマット文字列で、arg1 arg2 ... argN はその引数。
 
 <例>
 
