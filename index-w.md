@@ -16,13 +16,13 @@
 
 [with-open-file](with-open-file) 関数[#!macro]
 
-[with-open-stream]()
+[with-open-stream](with-open-stream) 関数[#!macro]
 
-[with-output-to-string]()
+[with-output-to-string](with-output-to-string) 関数[#!macro]
 
-[within-class]()
+[within-class](within-class) 関数[#!macro]
 
-[within-package]()
+[within-package](within-package) 関数[#!macro]
 
 [without-interrupts]()
 
