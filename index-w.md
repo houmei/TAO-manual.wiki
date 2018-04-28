@@ -24,7 +24,7 @@
 
 [within-package](within-package) 関数[#!macro]
 
-[without-interrupts](without-interrupts) 関数[#!expr]
+[without-interrupts](without-interrupts) 関数[#!subr]
 
 [wrap]()
 
